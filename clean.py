@@ -14,6 +14,6 @@ def main():
     df_cleaned = df_cleaned[~df_cleaned['job'].str.contains('insurance', case=False, na=False)]
 
     df_cleaned.to_csv(output, index=False)
-
+    print(f"Cleaned data shape: {df_cleaned.shape}")
 if __name__ == "__main__":
     main()
